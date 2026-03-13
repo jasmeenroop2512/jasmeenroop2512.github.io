@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Jasmeen – Computer Faculty & CS Teacher. Educating the next generation of technology leaders." />
+  <meta name="keywords" content="Computer Faculty, CS Teacher, Programming, Web Development, Jasmeen" />
+  <meta property="og:title" content="Jasmeen | Computer Faculty" />
+  <meta property="og:description" content="Educating the next generation of technology leaders." />
+  <meta property="og:type" content="website" />
+  <title>Jasmeen | Computer Faculty</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header id="navbar" role="banner">
+    <nav class="nav-container" role="navigation" aria-label="Main navigation">
+      <a href="#hero" class="nav-logo" aria-label="Jasmeen Home">
+        <span class="logo-dot"></span> Jasmeen
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks" role="list">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#certifications">Education</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+      <button class="dark-toggle" id="darkToggle" aria-label="Toggle dark mode">
+        <i class="fa-solid fa-moon" id="darkIcon"></i>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===================== HERO ===================== -->
+    <section id="hero" class="hero" aria-label="Introduction">
+      <div class="hero-bg-grid"></div>
+      <div class="hero-content">
+        <div class="hero-text" data-animate>
+          <span class="hero-badge">
+            <i class="fa-solid fa-chalkboard-user"></i> Computer Faculty
+          </span>
+          <h1 class="hero-name">
+            Hi, I'm <em>Jasmeen</em>
+          </h1>
+          <p class="hero-tagline">Educating the next generation<br/>of technology leaders.</p>
+          <p class="hero-sub">Passionate educator bridging the gap between complex computer science concepts and real-world application — one student at a time.</p>
+          <div class="hero-cta">
+            <a href="#portfolio" class="btn btn-primary">
+              <i class="fa-solid fa-briefcase"></i> View My Work
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              <i class="fa-solid fa-envelope"></i> Contact Me
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat"><span class="stat-number">8+</span><span class="stat-label">Years Teaching</span></div>
+            <div class="stat-divider"></div>
+            <div class="stat"><span class="stat-number">500+</span><span class="stat-label">Students Taught</span></div>
+            <div class="stat-divider"></div>
+            <div class="stat"><span class="stat-number">12+</span><span class="stat-label">Courses Designed</span></div>
+          </div>
+        </div>
+        <div class="hero-photo-wrap" data-animate data-delay="200">
+          <div class="hero-photo-ring"></div>
+          <div class="hero-photo" aria-label="Jasmeen's professional photo">
+            <div class="photo-placeholder">
+              <i class="fa-solid fa-user-tie"></i>
+            </div>
+          </div>
+          <div class="hero-float-badge badge-top">
+            <i class="fa-solid fa-laptop-code"></i> CS Educator
+          </div>
+          <div class="hero-float-badge badge-bottom">
+            <i class="fa-solid fa-star"></i> 4.9 Rating
+          </div>
+        </div>
+      </div>
+      <div class="hero-scroll-cue" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT ===================== -->
+    <section id="about" class="section about" aria-label="About Me">
+      <div class="container">
+        <div class="section-label">
+          <span class="label-line"></span>01. About
+        </div>
+        <div class="about-grid">
+          <div class="about-image-col" data-animate>
+            <div class="about-img-frame">
+              <div class="about-photo-placeholder">
+                <i class="fa-solid fa-chalkboard-user"></i>
+              </div>
+              <div class="about-img-decor"></div>
+            </div>
+            <div class="about-badges">
+              <div class="about-badge">
+                <i class="fa-solid fa-award"></i>
+                <div><strong>Certified</strong><span>CS Educator</span></div>
+              </div>
+              <div class="about-badge">
+                <i class="fa-solid fa-users-line"></i>
+                <div><strong>500+</strong><span>Students</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="about-text-col" data-animate data-delay="150">
+            <h2 class="section-title">Shaping Minds, <em>One Byte at a Time</em></h2>
+            <p>With over 8 years of experience in computer science education, I have dedicated my career to making technology accessible, exciting, and meaningful for students of all backgrounds and skill levels.</p>
+            <p>My teaching philosophy centers on <strong>hands-on learning</strong>, critical thinking, and real-world application. I believe every student has the potential to understand and harness the power of computing — my role is to unlock that potential.</p>
+            <p>From programming fundamentals and web development to database systems and digital literacy, I bring enthusiasm and depth to every classroom session, workshop, and mentoring opportunity.</p>
+            <div class="about-expertise">
+              <span class="expertise-tag"><i class="fa-solid fa-code"></i> Programming</span>
+              <span class="expertise-tag"><i class="fa-solid fa-globe"></i> Web Dev</span>
+              <span class="expertise-tag"><i class="fa-solid fa-database"></i> Databases</span>
+              <span class="expertise-tag"><i class="fa-solid fa-laptop"></i> IT Fundamentals</span>
+              <span class="expertise-tag"><i class="fa-solid fa-chalkboard"></i> Digital Literacy</span>
+              <span class="expertise-tag"><i class="fa-solid fa-brain"></i> Curriculum Design</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== SKILLS ===================== -->
+    <section id="skills" class="section skills" aria-label="Skills">
+      <div class="container">
+        <div class="section-label">
+          <span class="label-line"></span>02. Skills
+        </div>
+        <h2 class="section-title centered">Areas of <em>Expertise</em></h2>
+        <p class="section-sub centered">A blend of technical knowledge and pedagogical skills that drive effective teaching.</p>
+        <div class="skills-grid">
+          <div class="skill-card" data-animate>
+            <div class="skill-icon" style="--icon-color: #2563eb;">
+              <i class="fa-solid fa-code"></i>
+            </div>
+            <h3>Programming Fundamentals</h3>
+            <p>Python, C++, Java basics — teaching logic, algorithms, and problem-solving from ground up.</p>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar" data-percent="90"></div>
+            </div>
+            <span class="skill-percent">90%</span>
+          </div>
+          <div class="skill-card" data-animate data-delay="80">
+            <div class="skill-icon" style="--icon-color: #0d9488;">
+              <i class="fa-brands fa-microsoft"></i>
+            </div>
+            <h3>MS Office Suite</h3>
+            <p>Word, Excel, PowerPoint, Access — practical productivity tools for academic and professional use.</p>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar" data-percent="95"></div>
+            </div>
+            <span class="skill-percent">95%</span>
+          </div>
+          <div class="skill-card" data-animate data-delay="160">
+            <div class="skill-icon" style="--icon-color: #7c3aed;">
+              <i class="fa-brands fa-html5"></i>
+            </div>
+            <h3>Web Development Basics</h3>
+            <p>HTML5, CSS3, JavaScript fundamentals — building web literacy in the next generation.</p>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar" data-percent="85"></div>
+            </div>
+            <span class="skill-percent">85%</span>
+          </div>
+          <div class="skill-card" data-animate data-delay="240">
+            <div class="skill-icon" style="--icon-color: #dc2626;">
+              <i class="fa-solid fa-database"></i>
+            </div>
+            <h3>Database Fundamentals</h3>
+            <p>SQL, MySQL, relational concepts, normalization — the backbone of modern applications.</p>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar" data-percent="88"></div>
+            </div>
+            <span class="skill-percent">88%</span>
+          </div>
+          <div class="skill-card" data-animate data-delay="320">
+            <div class="skill-icon" style="--icon-color: #ea580c;">
+              <i class="fa-solid fa-chalkboard"></i>
+            </div>
+            <h3>Digital Education Tools</h3>
+            <p>Google Classroom, Moodle, Zoom — leveraging EdTech for engaging and effective remote learning.</p>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar" data-percent="92"></div>
+            </div>
+            <span class="skill-percent">92%</span>
+          </div>
+          <div class="skill-card" data-animate data-delay="400">
+            <div class="skill-icon" style="--icon-color: #16a34a;">
+              <i class="fa-solid fa-people-group"></i>
+            </div>
+            <h3>Classroom Management</h3>
+            <p>Creating inclusive, structured, and supportive learning environments for diverse student groups.</p>
+            <div class="skill-bar-wrap">
+              <div class="skill-bar" data-percent="96"></div>
+            </div>
+            <span class="skill-percent">96%</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PORTFOLIO ===================== -->
+    <section id="portfolio" class="section portfolio" aria-label="Teaching Portfolio">
+      <div class="container">
+        <div class="section-label">
+          <span class="label-line"></span>03. Portfolio
+        </div>
+        <h2 class="section-title centered">Teaching <em>Portfolio</em></h2>
+        <p class="section-sub centered">Courses, projects, and educational initiatives I've led.</p>
+        <div class="portfolio-filter" role="tablist">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="filter-btn" data-filter="course" role="tab" aria-selected="false">Courses</button>
+          <button class="filter-btn" data-filter="project" role="tab" aria-selected="false">Projects</button>
+          <button class="filter-btn" data-filter="workshop" role="tab" aria-selected="false">Workshops</button>
+        </div>
+        <div class="portfolio-grid">
+
+          <article class="portfolio-card" data-category="course" data-animate>
+            <div class="card-icon-wrap" style="--card-color: #2563eb;">
+              <i class="fa-solid fa-laptop-code"></i>
+            </div>
+            <div class="card-tag">Course</div>
+            <h3>Introduction to Computer Science</h3>
+            <p>Comprehensive Semester I & II course covering hardware, software, OS concepts, and basic programming logic for 10th & 11th graders.</p>
+            <div class="card-meta">
+              <span><i class="fa-solid fa-users"></i> 60+ students/year</span>
+              <span><i class="fa-solid fa-clock"></i> Full semester</span>
+            </div>
+          </article>
+
+          <article class="portfolio-card" data-category="course" data-animate data-delay="100">
+            <div class="card-icon-wrap" style="--card-color: #0d9488;">
+              <i class="fa-brands fa-python"></i>
+            </div>
+            <div class="card-tag">Course</div>
+            <h3>Python Programming</h3>
+            <p>Hands-on Python course from variables and loops to file I/O and basic OOP. Students build real mini-projects by end of semester.</p>
+            <div class="card-meta">
+              <span><i class="fa-solid fa-users"></i> 45+ students</span>
+              <span><i class="fa-solid fa-star"></i> 4.9 rating</span>
+            </div>
+          </article>
+
+          <article class="portfolio-card" data-category="course" data-animate data-delay="200">
+            <div class="card-icon-wrap" style="--card-color: #7c3aed;">
+              <i class="fa-solid fa-table"></i>
+            </div>
+            <div class="card-tag">Course</div>
+            <h3>Database Management</h3>
+            <p>SQL-focused course covering RDBMS concepts, query writing, normalization, and real-world data modeling using MySQL Workbench.</p>
+            <div class="card-meta">
+              <span><i class="fa-solid fa-users"></i> 35+ students</span>
+              <span><i class="fa-solid fa-clock"></i> Full semester</span>
+            </div>
+          </article>
+
+          <article class="portfolio-card" data-category="project" data-animate>
+            <div class="card-icon-wrap" style="--card-color: #dc2626;">
+              <i class="fa-solid fa-globe"></i>
+            </div>
+            <div class="card-tag">Project</div>
+            <h3>Student Web Dev Showcase</h3>
+            <p>Annual student exhibition where learners present personal portfolio websites built using HTML, CSS, and JavaScript over one semester.</p>
+            <div class="card-meta">
+              <span><i class="fa-solid fa-trophy"></i> Annual event</span>
+              <span><i class="fa-solid fa-users"></i> 25+ projects</span>
+            </div>
+          </article>
+
+          <article class="portfolio-card" data-category="project" data-animate data-delay="100">
+            <div class="card-icon-wrap" style="--card-color: #ea580c;">
+              <i class="fa-solid fa-robot"></i>
+            </div>
+            <div class="card-tag">Project</div>
+            <h3>Tech for Good Initiative</h3>
+            <p>Cross-curricular project where students use technology to solve a community problem — from apps to presentations and data surveys.</p>
+            <div class="card-meta">
+              <span><i class="fa-solid fa-calendar"></i> Ongoing</span>
+              <span><i class="fa-solid fa-award"></i> Award-winning</span>
+            </div>
+          </article>
+
+          <article class="portfolio-card" data-category="workshop" data-animate data-delay="200">
+            <div class="card-icon-wrap" style="--card-color: #16a34a;">
+              <i class="fa-solid fa-chalkboard-user"></i>
+            </div>
+            <div class="card-tag">Workshop</div>
+            <h3>Digital Literacy Workshop</h3>
+            <p>Two-day intensive workshop for students and parents on internet safety, privacy, misinformation, and responsible tech use.</p>
+            <div class="card-meta">
+              <span><i class="fa-solid fa-users"></i> 100+ attendees</span>
+              <span><i class="fa-solid fa-calendar"></i> Bi-annual</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== EXPERIENCE ===================== -->
+    <section id="experience" class="section experience" aria-label="Experience">
+      <div class="container">
+        <div class="section-label">
+          <span class="label-line"></span>04. Experience
+        </div>
+        <h2 class="section-title centered">Professional <em>Journey</em></h2>
+        <div class="timeline">
+
+          <div class="timeline-item" data-animate>
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-period">2020 – Present</span>
+              <h3>Senior Computer Faculty</h3>
+              <div class="timeline-org"><i class="fa-solid fa-building-columns"></i> Govt. Senior Secondary School</div>
+              <p>Lead instructor for Computer Science grades 9–12. Developed and revised curriculum aligned with CBSE/State Board standards. Mentored junior faculty and coordinated the annual Tech Fest.</p>
+              <div class="timeline-tags">
+                <span>CBSE Curriculum</span><span>Mentorship</span><span>Tech Fest Lead</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-animate data-delay="100">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-period">2017 – 2020</span>
+              <h3>Computer Science Teacher</h3>
+              <div class="timeline-org"><i class="fa-solid fa-school"></i> DPS International School</div>
+              <p>Taught computer fundamentals, MS Office, and introductory programming to middle and high school students. Introduced project-based learning and raised average grade by 18%.</p>
+              <div class="timeline-tags">
+                <span>Project-Based Learning</span><span>MS Office</span><span>Programming</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-animate data-delay="200">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-period">2016 – 2017</span>
+              <h3>IT Trainer (Guest Faculty)</h3>
+              <div class="timeline-org"><i class="fa-solid fa-laptop"></i> NIELIT Training Center</div>
+              <p>Conducted CCC (Course on Computer Concepts) and O-Level training sessions for government employees and adult learners. Designed practical assessment tools.</p>
+              <div class="timeline-tags">
+                <span>CCC Training</span><span>O-Level</span><span>Adult Education</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-animate data-delay="300">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-period">2015 – 2016</span>
+              <h3>Teaching Assistant</h3>
+              <div class="timeline-org"><i class="fa-solid fa-university"></i> Punjab Technical University</div>
+              <p>Assisted professors in lab sessions for BCA and B.Sc. IT students. Conducted doubt-clearing sessions and created study resources.</p>
+              <div class="timeline-tags">
+                <span>Higher Education</span><span>Lab Sessions</span><span>BCA / B.Sc. IT</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CERTIFICATIONS ===================== -->
+    <section id="certifications" class="section certifications" aria-label="Education & Certifications">
+      <div class="container">
+        <div class="section-label">
+          <span class="label-line"></span>05. Education
+        </div>
+        <h2 class="section-title centered">Education & <em>Certifications</em></h2>
+        <p class="section-sub centered">Academic degrees and professional credentials that underpin my teaching expertise.</p>
+        <div class="cert-grid">
+
+          <div class="cert-card featured" data-animate>
+            <div class="cert-ribbon">Highest Degree</div>
+            <div class="cert-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div class="cert-year">2015</div>
+            <h3>M.Sc. Computer Science</h3>
+            <p class="cert-org">Punjab Technical University</p>
+            <p class="cert-desc">Specialization in Software Engineering & Database Systems. Gold medalist.</p>
+          </div>
+
+          <div class="cert-card" data-animate data-delay="100">
+            <div class="cert-icon"><i class="fa-solid fa-book-open"></i></div>
+            <div class="cert-year">2013</div>
+            <h3>B.Sc. Computer Science (Hons)</h3>
+            <p class="cert-org">Punjabi University, Patiala</p>
+            <p class="cert-desc">Core coursework in algorithms, OS, DBMS, and networking.</p>
+          </div>
+
+          <div class="cert-card" data-animate data-delay="200">
+            <div class="cert-icon"><i class="fa-brands fa-microsoft"></i></div>
+            <div class="cert-year">2018</div>
+            <h3>MOS Certification</h3>
+            <p class="cert-org">Microsoft Office Specialist</p>
+            <p class="cert-desc">Certified in Word, Excel, and PowerPoint — Expert level.</p>
+          </div>
+
+          <div class="cert-card" data-animate data-delay="300">
+            <div class="cert-icon"><i class="fa-solid fa-chalkboard"></i></div>
+            <div class="cert-year">2019</div>
+            <h3>B.Ed. (Computer Science)</h3>
+            <p class="cert-org">IGNOU</p>
+            <p class="cert-desc">Professional teaching qualification with specialization in CS pedagogy.</p>
+          </div>
+
+          <div class="cert-card" data-animate data-delay="400">
+            <div class="cert-icon"><i class="fa-brands fa-google"></i></div>
+            <div class="cert-year">2021</div>
+            <h3>Google Certified Educator</h3>
+            <p class="cert-org">Google for Education</p>
+            <p class="cert-desc">Level 1 & 2 certified in Google Workspace for Education.</p>
+          </div>
+
+          <div class="cert-card" data-animate data-delay="500">
+            <div class="cert-icon"><i class="fa-solid fa-shield-halved"></i></div>
+            <div class="cert-year">2022</div>
+            <h3>Cybersecurity Awareness</h3>
+            <p class="cert-org">NASSCOM FutureSkills</p>
+            <p class="cert-desc">Cybersecurity fundamentals and digital safety educator certification.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== GALLERY ===================== -->
+    <section id="gallery" class="section gallery" aria-label="Student Projects Gallery">
+      <div class="container">
+        <div class="section-label">
+          <span class="label-line"></span>06. Gallery
+        </div>
+        <h2 class="section-title centered">Student <em>Moments</em></h2>
+        <p class="section-sub centered">Snapshots of learning, collaboration, and achievement from our computer lab.</p>
+        <div class="gallery-grid">
+          <div class="gallery-item tall" data-animate>
+            <div class="gallery-placeholder">
+              <i class="fa-solid fa-laptop-code"></i>
+              <span>Python Lab Session</span>
+            </div>
+          </div>
+          <div class="gallery-item" data-animate data-delay="80">
+            <div class="gallery-placeholder">
+              <i class="fa-solid fa-users-between-lines"></i>
+              <span>Group Project</span>
+            </div>
+          </div>
+          <div class="gallery-item" data-animate data-delay="160">
+            <div class="gallery-placeholder">
+              <i class="fa-solid fa-award"></i>
+              <span>Annual Tech Fest</span>
+            </div>
+          </div>
+          <div class="gallery-item wide" data-animate data-delay="240">
+            <div class="gallery-placeholder">
+              <i class="fa-solid fa-chalkboard-user"></i>
+              <span>Workshop: Digital Literacy</span>
+            </div>
+          </div>
+          <div class="gallery-item" data-animate data-delay="320">
+            <div class="gallery-placeholder">
+              <i class="fa-solid fa-robot"></i>
+              <span>Robotics Activity</span>
+            </div>
+          </div>
+          <div class="gallery-item" data-animate data-delay="400">
+            <div class="gallery-placeholder">
+              <i class="fa-solid fa-globe"></i>
+              <span>Web Dev Showcase</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TESTIMONIALS ===================== -->
+    <section id="testimonials" class="section testimonials" aria-label="Testimonials">
+      <div class="container">
+        <div class="section-label">
+          <span class="label-line"></span>07. Testimonials
+        </div>
+        <h2 class="section-title centered">What They <em>Say</em></h2>
+        <div class="testimonials-track-wrap" aria-live="polite">
+          <div class="testimonials-track" id="testimonialsTrack">
+
+            <blockquote class="testimonial-card">
+              <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+              <p>"Jasmeen ma'am made programming feel like a superpower. Her ability to break down complex concepts into simple steps is unmatched. I secured 95% in boards because of her guidance."</p>
+              <footer>
+                <div class="testimonial-avatar">A</div>
+                <div>
+                  <cite>Arjun Sharma</cite>
+                  <span>Class XII Student, 2023</span>
+                </div>
+                <div class="stars" aria-label="5 star rating">★★★★★</div>
+              </footer>
+            </blockquote>
+
+            <blockquote class="testimonial-card">
+              <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+              <p>"I joined teaching terrified of computers. Jasmeen's patient and methodical teaching style transformed me into a confident IT user. Her workshops are the best professional development I've attended."</p>
+              <footer>
+                <div class="testimonial-avatar">P</div>
+                <div>
+                  <cite>Priya Verma</cite>
+                  <span>Colleague, DPS School</span>
+                </div>
+                <div class="stars" aria-label="5 star rating">★★★★★</div>
+              </footer>
+            </blockquote>
+
+            <blockquote class="testimonial-card">
+              <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+              <p>"The Python course Jasmeen designed was practical, well-structured, and genuinely fun. I went on to pursue a B.Tech in CS, and her foundations made my first year incredibly smooth."</p>
+              <footer>
+                <div class="testimonial-avatar">R</div>
+                <div>
+                  <cite>Rahul Nanda</cite>
+                  <span>Former Student, B.Tech CS</span>
+                </div>
+                <div class="stars" aria-label="5 star rating">★★★★★</div>
+              </footer>
+            </blockquote>
+
+            <blockquote class="testimonial-card">
+              <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+              <p>"Jasmeen brings an infectious energy to every lesson. Her classroom is always buzzing with curiosity. She manages 60 students with grace and still finds time for individual attention."</p>
+              <footer>
+                <div class="testimonial-avatar">S</div>
+                <div>
+                  <cite>Sunita Rani</cite>
+                  <span>Principal, Govt. Sr. Sec. School</span>
+                </div>
+                <div class="stars" aria-label="5 star rating">★★★★★</div>
+              </footer>
+            </blockquote>
+
+          </div>
+        </div>
+        <div class="testimonials-nav" aria-label="Testimonial navigation">
+          <button class="t-nav prev" id="tPrev" aria-label="Previous testimonial"><i class="fa-solid fa-arrow-left"></i></button>
+          <div class="t-dots" id="tDots" aria-label="Testimonial position"></div>
+          <button class="t-nav next" id="tNext" aria-label="Next testimonial"><i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section id="contact" class="section contact" aria-label="Contact">
+      <div class="container">
+        <div class="section-label">
+          <span class="label-line"></span>08. Contact
+        </div>
+        <h2 class="section-title centered">Get In <em>Touch</em></h2>
+        <p class="section-sub centered">Whether you'd like to collaborate, attend a workshop, or just say hello — I'd love to hear from you.</p>
+
+        <div class="contact-grid">
+          <div class="contact-info" data-animate>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div>
+                <span>Email</span>
+                <a href="mailto:jasmeen@example.com">jasmeen@example.com</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+              <div>
+                <span>Phone</span>
+                <a href="tel:+919876543210">+91 98765 43210</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div>
+                <span>Location</span>
+                <address>Punjab, India</address>
+              </div>
+            </div>
+            <div class="social-links" aria-label="Social media links">
+              <a href="#" aria-label="LinkedIn profile" class="social-link"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="#" aria-label="GitHub profile" class="social-link"><i class="fa-brands fa-github"></i></a>
+              <a href="#" aria-label="Twitter profile" class="social-link"><i class="fa-brands fa-twitter"></i></a>
+              <a href="#" aria-label="YouTube channel" class="social-link"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate data-animate data-delay="150" aria-label="Contact form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="Rahul Sharma" required autocomplete="name" />
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="rahul@example.com" required autocomplete="email" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Workshop inquiry / Collaboration" />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your query..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <i class="fa-solid fa-paper-plane"></i> Send Message
+            </button>
+            <p class="form-success" id="formSuccess" aria-live="polite" hidden>
+              <i class="fa-solid fa-circle-check"></i> Thank you! Your message has been sent.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-dot"></span> Jasmeen
+        <p>Computer Faculty · Passionate Educator · Technology Advocate</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="footer-socials" aria-label="Social media">
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+      </div>
+      <p class="footer-copy">© 2025 Jasmeen. All rights reserved. Crafted with <i class="fa-solid fa-heart" style="color: var(--accent);"></i> for education.</p>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top -->
+  <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
